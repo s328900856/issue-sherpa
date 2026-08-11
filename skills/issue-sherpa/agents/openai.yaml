@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue Sherpa"
+  short_description: "Turn vague issue reports into actionable maintainer triage."
+  default_prompt: "Use $issue-sherpa to triage this GitHub issue and draft a maintainer reply."
