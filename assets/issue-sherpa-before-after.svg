@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#0f172a"/>
+  <text x="60" y="72" fill="#f8fafc" font-family="Arial,sans-serif" font-size="34" font-weight="700">Issue Sherpa · 30-second triage</text>
+  <text x="60" y="108" fill="#94a3b8" font-family="Arial,sans-serif" font-size="18">Synthetic example — local, no network, no API key</text>
+  <rect x="60" y="155" width="450" height="410" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="92" y="205" fill="#fda4af" font-family="Arial,sans-serif" font-size="23" font-weight="700">BEFORE · vague report</text>
+  <text x="92" y="270" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="24">“After upgrade, sync stopped.</text>
+  <text x="92" y="308" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="24">Please fix ASAP.”</text>
+  <text x="92" y="395" fill="#94a3b8" font-family="Arial,sans-serif" font-size="19">Missing: version · OS · steps</text>
+  <text x="92" y="430" fill="#94a3b8" font-family="Arial,sans-serif" font-size="19">· expected result · logs</text>
+  <path d="M535 360 H655" stroke="#38bdf8" stroke-width="8"/>
+  <path d="M630 335 L665 360 L630 385" fill="none" stroke="#38bdf8" stroke-width="8"/>
+  <rect x="690" y="155" width="450" height="410" rx="18" fill="#172554" stroke="#38bdf8" stroke-width="2"/>
+  <text x="722" y="205" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="23" font-weight="700">AFTER · actionable brief</text>
+  <text x="722" y="260" fill="#f8fafc" font-family="Arial,sans-serif" font-size="20" font-weight="700">Bug · P2 · needs clarification</text>
+  <text x="722" y="315" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="19">Ask for version, OS, and steps</text>
+  <text x="722" y="352" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="19">Check sync error and recent logs</text>
+  <text x="722" y="389" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="19">Draft a respectful maintainer reply</text>
+  <rect x="722" y="445" width="270" height="52" rx="10" fill="#0284c7"/>
+  <text x="752" y="479" fill="#fff" font-family="Arial,sans-serif" font-size="19" font-weight="700">One next action</text>
+</svg>

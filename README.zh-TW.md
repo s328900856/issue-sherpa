@@ -1,5 +1,17 @@
 # Issue Sherpa
 
+![Issue Sherpa 前後對照示範](assets/issue-sherpa-before-after.svg)
+
+## Before / After 範例
+
+請看[合成的 30 秒分流範例](examples/before-after.md)。這是可重現的示範，不代表真實使用者或採用數據。
+
+## v0.1.0 首次發布
+
+首個公開版本包含 repository Skill、離線評分工具、中英文文件、測試，以及 Before/After 示範。詳見[發布說明](RELEASE_NOTES_v0.1.0.md)。
+
+未來只有在維護者同意且有可驗證連結時，才會加入真實使用案例；目前提供[案例模板](examples/maintainer-case-template.md)。
+
 **把模糊的 GitHub Issue 變成清楚的下一步——不用 SaaS 帳號，也不用 API key。**
 
 [English](README.md)
